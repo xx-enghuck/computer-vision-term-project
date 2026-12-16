@@ -1,0 +1,9 @@
+﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
+보조,E9,기본 비율,비율,0.8,results/E9/summary.json
+보조,E9,한 쌍의 책장별 관찰점,개,6,results/E9/details/landmarks.json
+표,E9,뒤쪽 책장,평균 오차(px),1.63,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,뒤쪽 책장,3px 이내,16,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,뒤쪽 책장,전체,18,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,앞쪽 책장,평균 오차(px),638.19,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,앞쪽 책장,3px 이내,0,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,앞쪽 책장,전체,18,results/E9/details/landmarks.json + results/E9/details/geometry.json

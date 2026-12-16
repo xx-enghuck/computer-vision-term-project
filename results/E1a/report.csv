@@ -1,0 +1,52 @@
+﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
+보조,E1A,0-1 기준점 display,개,13,results/E1a/details/anchor_checks.csv
+보조,E1A,0-1 기준점 travel,개,22,results/E1a/details/anchor_checks.csv
+보조,E1A,0-1 기준점 합,개,35,results/E1a/details/anchor_checks.csv
+보조,E1A,1-2 기준점 display,개,16,results/E1a/details/anchor_checks.csv
+보조,E1A,1-2 기준점 travel,개,22,results/E1a/details/anchor_checks.csv
+보조,E1A,1-2 기준점 합,개,38,results/E1a/details/anchor_checks.csv
+표,E1A,Frame 0→1 · Inlier,Harris 개수,404,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,Harris 전체,688,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,Harris 비율(%),58.72,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,SIFT 개수,219,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,SIFT 전체,581,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,SIFT 비율(%),37.69,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,Harris 개수,316,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,Harris 전체,716,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,Harris 비율(%),44.13,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,SIFT 개수,231,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,SIFT 전체,731,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,SIFT 비율(%),31.60,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,Harris 개수,564,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,Harris 전체,688,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,Harris 비율(%),81.98,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,SIFT 개수,352,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,SIFT 전체,581,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,SIFT 비율(%),60.59,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,Harris 개수,555,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,Harris 전체,716,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,Harris 비율(%),77.51,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,SIFT 개수,419,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,SIFT 전체,731,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,SIFT 비율(%),57.32,results/E1a/details/adjacent_errors.csv
+보조,E1A,Harris 1.5배 후보,개,1207,results/E1a/details/scale_diagnostics.csv
+보조,E1A,SIFT 1.5배 후보,개,1043,results/E1a/details/scale_diagnostics.csv
+표,E1A,1.5배 축소 · Correct Match,Harris 개수,80,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,Harris 전체,224,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,Harris 비율(%),35.71,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,SIFT 개수,50,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,SIFT 전체,313,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,SIFT 비율(%),15.97,results/E1a/details/scale_matches.csv
+보조,E1A,SIFT 2배 정답 중 한 옥타브 차이,개,495,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,Harris 개수,11,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,Harris 전체,152,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,Harris 비율(%),7.24,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,SIFT 개수,496,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,SIFT 전체,757,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,SIFT 비율(%),65.52,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,Harris 개수,1,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,Harris 전체,155,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,Harris 비율(%),0.65,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,SIFT 개수,25,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,SIFT 전체,329,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,SIFT 비율(%),7.60,results/E1a/details/scale_matches.csv

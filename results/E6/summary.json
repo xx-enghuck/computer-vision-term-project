@@ -1,0 +1,36 @@
+{
+  "experiment": "e6",
+  "prediction": "폭 0에서는 한쪽 프레임만 쓰므로 혼합으로 인한 이중 윤곽은 없지만 정렬이나 밝기가 조금만 달라도 이음선이 가장 선명할 것이다. 10 px에서 중앙의 색 차이가 크게 줄고 50 px에서는 전환이 더 자연스러워질 것으로 예상한다. 200 px와 겹침 전체에서는 중앙의 이음선이 더 약해지겠지만 어긋난 책등과 선반이 넓은 범위에서 겹쳐 잔상이 늘 것이다. 두 현상을 함께 고려하면 50 px가 가장 무난할 것으로 예상한다.",
+  "seed": 0,
+  "max_features": 2500,
+  "variant": "v0",
+  "ratio": 0.8,
+  "ransac_threshold_px": 3.0,
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "folder": "data/frames/set1_frames",
+  "frames": [
+    "frame_000.jpg",
+    "frame_001.jpg",
+    "frame_002.jpg"
+  ],
+  "prediction_file": "data/experiment_inputs/E6/prediction.json",
+  "rows": 5,
+  "files": [
+    "details/alpha_profiles.csv",
+    "details/band_0.png",
+    "details/band_10.png",
+    "details/band_200.png",
+    "details/band_50.png",
+    "details/band_full.png",
+    "details/center_control.csv",
+    "details/diagnostics.csv",
+    "details/locations.json",
+    "details/pairs.json",
+    "details/prediction.json",
+    "details/probes.csv",
+    "details/seams.csv",
+    "figure.png",
+    "table.csv"
+  ]
+}

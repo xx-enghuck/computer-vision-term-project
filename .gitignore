@@ -1,17 +1,14 @@
-# Local working copies, reports and previous project layout
-/local_backup/
-/results/
-/set1_frames
-/set2_frames
-/extract_franes/
-/submissions/
-/scratch/
-/comparison.csv
-/.output-*/
-/.output.lock
+# Development environment
 /.venv/
-/.dist/
 __pycache__/
 *.py[cod]
 .DS_Store
 *.swp
+
+# Temporary builds, custom runs and local Word comparisons
+/.output-*/
+/.output.lock
+/scratch/
+/comparison.csv
+/local_backup/
+/submissions/

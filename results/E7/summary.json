@@ -1,0 +1,30 @@
+{
+  "experiment": "e7",
+  "prediction": "간격이 짧으면 연속 두 영상에서 같은 물체가 더 비슷한 위치와 크기로 보여 쌍당 평균 인라이어 수는 5, 15, 30, 60프레임 순으로 줄어들 것으로 예상한다. 5프레임 간격은 작은 추정 오차를 가장 많이 이어 붙이고, 60프레임 간격은 한 번에 장면이 크게 바뀌므로 공통 마지막 프레임에서의 누적 왕복 오차는 중간 간격인 15 또는 30프레임에서 가장 작을 것으로 본다.",
+  "seed": 0,
+  "max_features": 2500,
+  "variant": "v0",
+  "ratio": 0.8,
+  "ransac_threshold_px": 3.0,
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "video": "data/videos/set1.MOV",
+  "prediction_file": "data/experiment_inputs/E7/prediction.json",
+  "rows": 4,
+  "files": [
+    "details/curves.csv",
+    "details/endpoints.csv",
+    "details/extraction.json",
+    "details/grid_errors.csv",
+    "details/landmark_errors.csv",
+    "details/landmarks.json",
+    "details/pairs.csv",
+    "details/prediction.json",
+    "details/restart_control.csv",
+    "details/seed_runs.csv",
+    "details/sensitivity.csv",
+    "details/validation_plan.json",
+    "figure.png",
+    "table.csv"
+  ]
+}

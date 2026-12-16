@@ -1,0 +1,35 @@
+﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
+보조,E2,기본 반복 상한,회,5000,results/E2/details/trials.csv
+보조,E2,off 0-1 연장 후 반복,회,39952,results/E2/details/trials.csv
+보조,E2,off 1-2 연장 후 반복,회,54540,results/E2/details/trials.csv
+표,E2,off,매칭,5000,results/E2/details/trials.csv
+표,E2,off,연장 후 인라이어,597,results/E2/details/trials.csv
+표,E2,off,연장 후 비율(%),11.94,results/E2/details/trials.csv
+표,E2,off,기본 반복,10000,results/E2/details/trials.csv
+표,E2,off,연장 후 반복,94492,results/E2/details/trials.csv
+보조,E2,off 기본 인라이어,개,365,results/E2/details/trials.csv
+보조,E2,off 기본 비율,%,7.30,results/E2/details/trials.csv
+보조,E2,0.6 0-1 연장 후 반복,회,134,results/E2/details/trials.csv
+보조,E2,0.6 1-2 연장 후 반복,회,131,results/E2/details/trials.csv
+표,E2,0.6,매칭,574,results/E2/details/trials.csv
+표,E2,0.6,연장 후 인라이어,291,results/E2/details/trials.csv
+표,E2,0.6,연장 후 비율(%),50.70,results/E2/details/trials.csv
+표,E2,0.6,기본 반복,265,results/E2/details/trials.csv
+표,E2,0.6,연장 후 반복,265,results/E2/details/trials.csv
+보조,E2,0.75 0-1 연장 후 반복,회,246,results/E2/details/trials.csv
+보조,E2,0.75 1-2 연장 후 반복,회,395,results/E2/details/trials.csv
+표,E2,0.75,매칭,1039,results/E2/details/trials.csv
+표,E2,0.75,연장 후 인라이어,417,results/E2/details/trials.csv
+표,E2,0.75,연장 후 비율(%),40.13,results/E2/details/trials.csv
+표,E2,0.75,기본 반복,641,results/E2/details/trials.csv
+표,E2,0.75,연장 후 반복,641,results/E2/details/trials.csv
+보조,E2,0.9 0-1 연장 후 반복,회,5155,results/E2/details/trials.csv
+보조,E2,0.9 1-2 연장 후 반복,회,3160,results/E2/details/trials.csv
+표,E2,0.9,매칭,2285,results/E2/details/trials.csv
+표,E2,0.9,연장 후 인라이어,534,results/E2/details/trials.csv
+표,E2,0.9,연장 후 비율(%),23.37,results/E2/details/trials.csv
+표,E2,0.9,기본 반복,8160,results/E2/details/trials.csv
+표,E2,0.9,연장 후 반복,8315,results/E2/details/trials.csv
+보조,E2,0.9 기본 인라이어,개,531,results/E2/details/trials.csv
+보조,E2,0.9 기본 비율,%,23.24,results/E2/details/trials.csv
+보조,E2,0.75와 0.6의 인라이어 차이,개,126,results/E2/details/trials.csv

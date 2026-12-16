@@ -1,0 +1,74 @@
+﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
+표,E1B,1.5배 축소,v0 정답,50,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v0 정밀도(%),15.97,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v1 정답,64,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v1 정밀도(%),19.34,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v2 정답,90,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v2 정밀도(%),25.35,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v3 정답,141,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v3 정밀도(%),37.70,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v0 정답,496,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v0 정밀도(%),65.52,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v1 정답,476,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v1 정밀도(%),65.66,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v2 정답,497,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v2 정밀도(%),66.80,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v3 정답,514,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v3 정밀도(%),68.72,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v0 정답,25,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v0 정밀도(%),7.60,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v1 정답,32,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v1 정밀도(%),9.55,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v2 정답,44,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v2 정밀도(%),13.46,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v3 정답,74,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v3 정밀도(%),20.79,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v0 정답,792,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v0 정밀도(%),79.52,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v1 정답,779,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v1 정밀도(%),79.01,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v2 정답,742,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v2 정밀도(%),79.53,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v3 정답,746,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v3 정밀도(%),82.34,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v0 정답,929,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v0 정밀도(%),79.61,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v1 정답,934,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v1 정밀도(%),79.90,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v2 정답,980,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v2 정밀도(%),80.99,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v3 정답,1022,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v3 정밀도(%),82.15,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v0 정답,1569,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v0 정밀도(%),92.84,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v1 정답,1569,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v1 정밀도(%),93.06,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v2 정답,1569,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v2 정밀도(%),93.12,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v3 정답,1569,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v3 정밀도(%),92.90,results/E1b/details/matches.csv.gz
+보조,E1B,V0 회전 30°와 15° 정밀도 차이,%p,0.09,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,15° v1 오매칭,개,207,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,15° v2 오매칭,개,191,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,v3 전체 매칭 합,개,5317,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,v3 정답 합,개,4066,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,v3 통합 정밀도,%,76.47,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,4.1,v3 축소 3종 합,개,729,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 전체 매칭 합,개,5260,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 정답 합,개,4081,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 통합 정밀도,%,77.59,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 정답 변화,개,15,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 정밀도 변화,%p,1.11,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,4.1,no_gaussian 축소 3종 합,개,701,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 전체 매칭 합,개,5370,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 정답 합,개,3936,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 통합 정밀도,%,73.30,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 정답 변화,개,-130,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 정밀도 변화,%p,-3.18,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 전체 매칭 합,개,5254,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 정답 합,개,3922,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 통합 정밀도,%,74.65,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 정답 변화,개,-144,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 정밀도 변화,%p,-1.82,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,scale / 1.5 가중치 제거,개,-24,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,scale / 3 가중치 제거,개,-24,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv

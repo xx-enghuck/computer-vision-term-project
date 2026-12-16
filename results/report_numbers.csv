@@ -1,0 +1,308 @@
+﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
+보조,E1A,0-1 기준점 display,개,13,results/E1a/details/anchor_checks.csv
+보조,E1A,0-1 기준점 travel,개,22,results/E1a/details/anchor_checks.csv
+보조,E1A,0-1 기준점 합,개,35,results/E1a/details/anchor_checks.csv
+보조,E1A,1-2 기준점 display,개,16,results/E1a/details/anchor_checks.csv
+보조,E1A,1-2 기준점 travel,개,22,results/E1a/details/anchor_checks.csv
+보조,E1A,1-2 기준점 합,개,38,results/E1a/details/anchor_checks.csv
+표,E1A,Frame 0→1 · Inlier,Harris 개수,404,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,Harris 전체,688,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,Harris 비율(%),58.72,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,SIFT 개수,219,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,SIFT 전체,581,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · Inlier,SIFT 비율(%),37.69,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,Harris 개수,316,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,Harris 전체,716,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,Harris 비율(%),44.13,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,SIFT 개수,231,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,SIFT 전체,731,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · Inlier,SIFT 비율(%),31.60,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,Harris 개수,564,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,Harris 전체,688,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,Harris 비율(%),81.98,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,SIFT 개수,352,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,SIFT 전체,581,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 0→1 · 추정 정답,SIFT 비율(%),60.59,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,Harris 개수,555,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,Harris 전체,716,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,Harris 비율(%),77.51,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,SIFT 개수,419,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,SIFT 전체,731,results/E1a/details/adjacent_errors.csv
+표,E1A,Frame 1→2 · 추정 정답,SIFT 비율(%),57.32,results/E1a/details/adjacent_errors.csv
+보조,E1A,Harris 1.5배 후보,개,1207,results/E1a/details/scale_diagnostics.csv
+보조,E1A,SIFT 1.5배 후보,개,1043,results/E1a/details/scale_diagnostics.csv
+표,E1A,1.5배 축소 · Correct Match,Harris 개수,80,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,Harris 전체,224,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,Harris 비율(%),35.71,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,SIFT 개수,50,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,SIFT 전체,313,results/E1a/details/scale_matches.csv
+표,E1A,1.5배 축소 · Correct Match,SIFT 비율(%),15.97,results/E1a/details/scale_matches.csv
+보조,E1A,SIFT 2배 정답 중 한 옥타브 차이,개,495,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,Harris 개수,11,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,Harris 전체,152,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,Harris 비율(%),7.24,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,SIFT 개수,496,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,SIFT 전체,757,results/E1a/details/scale_matches.csv
+표,E1A,2배 축소 · Correct Match,SIFT 비율(%),65.52,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,Harris 개수,1,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,Harris 전체,155,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,Harris 비율(%),0.65,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,SIFT 개수,25,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,SIFT 전체,329,results/E1a/details/scale_matches.csv
+표,E1A,3배 축소 · Correct Match,SIFT 비율(%),7.60,results/E1a/details/scale_matches.csv
+표,E1B,1.5배 축소,v0 정답,50,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v0 정밀도(%),15.97,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v1 정답,64,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v1 정밀도(%),19.34,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v2 정답,90,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v2 정밀도(%),25.35,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v3 정답,141,results/E1b/details/matches.csv.gz
+표,E1B,1.5배 축소,v3 정밀도(%),37.70,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v0 정답,496,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v0 정밀도(%),65.52,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v1 정답,476,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v1 정밀도(%),65.66,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v2 정답,497,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v2 정밀도(%),66.80,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v3 정답,514,results/E1b/details/matches.csv.gz
+표,E1B,2배 축소,v3 정밀도(%),68.72,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v0 정답,25,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v0 정밀도(%),7.60,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v1 정답,32,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v1 정밀도(%),9.55,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v2 정답,44,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v2 정밀도(%),13.46,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v3 정답,74,results/E1b/details/matches.csv.gz
+표,E1B,3배 축소,v3 정밀도(%),20.79,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v0 정답,792,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v0 정밀도(%),79.52,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v1 정답,779,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v1 정밀도(%),79.01,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v2 정답,742,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v2 정밀도(%),79.53,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v3 정답,746,results/E1b/details/matches.csv.gz
+표,E1B,15° 회전,v3 정밀도(%),82.34,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v0 정답,929,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v0 정밀도(%),79.61,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v1 정답,934,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v1 정밀도(%),79.90,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v2 정답,980,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v2 정밀도(%),80.99,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v3 정답,1022,results/E1b/details/matches.csv.gz
+표,E1B,30° 회전,v3 정밀도(%),82.15,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v0 정답,1569,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v0 정밀도(%),92.84,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v1 정답,1569,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v1 정밀도(%),93.06,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v2 정답,1569,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v2 정밀도(%),93.12,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v3 정답,1569,results/E1b/details/matches.csv.gz
+표,E1B,90° 회전,v3 정밀도(%),92.90,results/E1b/details/matches.csv.gz
+보조,E1B,V0 회전 30°와 15° 정밀도 차이,%p,0.09,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,15° v1 오매칭,개,207,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,15° v2 오매칭,개,191,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,v3 전체 매칭 합,개,5317,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,v3 정답 합,개,4066,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,v3 통합 정밀도,%,76.47,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,4.1,v3 축소 3종 합,개,729,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 전체 매칭 합,개,5260,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 정답 합,개,4081,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 통합 정밀도,%,77.59,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 정답 변화,개,15,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_gaussian 정밀도 변화,%p,1.11,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,4.1,no_gaussian 축소 3종 합,개,701,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 전체 매칭 합,개,5370,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 정답 합,개,3936,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 통합 정밀도,%,73.30,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 정답 변화,개,-130,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_trilinear 정밀도 변화,%p,-3.18,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 전체 매칭 합,개,5254,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 정답 합,개,3922,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 통합 정밀도,%,74.65,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 정답 변화,개,-144,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,no_clip 정밀도 변화,%p,-1.82,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,scale / 1.5 가중치 제거,개,-24,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E1B,scale / 3 가중치 제거,개,-24,results/E1b/details/matches.csv.gz + results/E1b/table.csv + results/E1b/details/totals.csv
+보조,E2,기본 반복 상한,회,5000,results/E2/details/trials.csv
+보조,E2,off 0-1 연장 후 반복,회,39952,results/E2/details/trials.csv
+보조,E2,off 1-2 연장 후 반복,회,54540,results/E2/details/trials.csv
+표,E2,off,매칭,5000,results/E2/details/trials.csv
+표,E2,off,연장 후 인라이어,597,results/E2/details/trials.csv
+표,E2,off,연장 후 비율(%),11.94,results/E2/details/trials.csv
+표,E2,off,기본 반복,10000,results/E2/details/trials.csv
+표,E2,off,연장 후 반복,94492,results/E2/details/trials.csv
+보조,E2,off 기본 인라이어,개,365,results/E2/details/trials.csv
+보조,E2,off 기본 비율,%,7.30,results/E2/details/trials.csv
+보조,E2,0.6 0-1 연장 후 반복,회,134,results/E2/details/trials.csv
+보조,E2,0.6 1-2 연장 후 반복,회,131,results/E2/details/trials.csv
+표,E2,0.6,매칭,574,results/E2/details/trials.csv
+표,E2,0.6,연장 후 인라이어,291,results/E2/details/trials.csv
+표,E2,0.6,연장 후 비율(%),50.70,results/E2/details/trials.csv
+표,E2,0.6,기본 반복,265,results/E2/details/trials.csv
+표,E2,0.6,연장 후 반복,265,results/E2/details/trials.csv
+보조,E2,0.75 0-1 연장 후 반복,회,246,results/E2/details/trials.csv
+보조,E2,0.75 1-2 연장 후 반복,회,395,results/E2/details/trials.csv
+표,E2,0.75,매칭,1039,results/E2/details/trials.csv
+표,E2,0.75,연장 후 인라이어,417,results/E2/details/trials.csv
+표,E2,0.75,연장 후 비율(%),40.13,results/E2/details/trials.csv
+표,E2,0.75,기본 반복,641,results/E2/details/trials.csv
+표,E2,0.75,연장 후 반복,641,results/E2/details/trials.csv
+보조,E2,0.9 0-1 연장 후 반복,회,5155,results/E2/details/trials.csv
+보조,E2,0.9 1-2 연장 후 반복,회,3160,results/E2/details/trials.csv
+표,E2,0.9,매칭,2285,results/E2/details/trials.csv
+표,E2,0.9,연장 후 인라이어,534,results/E2/details/trials.csv
+표,E2,0.9,연장 후 비율(%),23.37,results/E2/details/trials.csv
+표,E2,0.9,기본 반복,8160,results/E2/details/trials.csv
+표,E2,0.9,연장 후 반복,8315,results/E2/details/trials.csv
+보조,E2,0.9 기본 인라이어,개,531,results/E2/details/trials.csv
+보조,E2,0.9 기본 비율,%,23.24,results/E2/details/trials.csv
+보조,E2,0.75와 0.6의 인라이어 차이,개,126,results/E2/details/trials.csv
+보조,E3,한 쌍의 검증점,개,5,data/checkpoints.json
+보조,E3,조건별 반복 수,회,500,results/E3/details/prediction.json + src/experiments.py
+표,E3,X · 4-point,0→1(px),16.07,results/E3/details/models.json + data/checkpoints.json
+표,E3,X · 4-point,1→2(px),24.63,results/E3/details/models.json + data/checkpoints.json
+표,E3,X · 4-point,평균(px),20.35,results/E3/details/models.json + data/checkpoints.json
+표,E3,X · Refitting,0→1(px),15.94,results/E3/details/models.json + data/checkpoints.json
+표,E3,X · Refitting,1→2(px),18.69,results/E3/details/models.json + data/checkpoints.json
+표,E3,X · Refitting,평균(px),17.32,results/E3/details/models.json + data/checkpoints.json
+표,E3,O · 4-point,0→1(px),16.07,results/E3/details/models.json + data/checkpoints.json
+표,E3,O · 4-point,1→2(px),24.63,results/E3/details/models.json + data/checkpoints.json
+표,E3,O · 4-point,평균(px),20.35,results/E3/details/models.json + data/checkpoints.json
+표,E3,O · Refitting,0→1(px),15.88,results/E3/details/models.json + data/checkpoints.json
+표,E3,O · Refitting,1→2(px),18.52,results/E3/details/models.json + data/checkpoints.json
+표,E3,O · Refitting,평균(px),17.20,results/E3/details/models.json + data/checkpoints.json
+보조,4.3,정규화 제거,px,0.12,data/checkpoints.json + results/E3/details/models.json
+보조,4.3,재추정 제거,px,3.15,data/checkpoints.json + results/E3/details/models.json
+보조,E4,한 조건의 시드 수,개,10,results/E4/details/runs.csv
+표,E4,1 · 20,0-1 평균,13.1,results/E4/details/runs.csv
+표,E4,1 · 20,0-1 표본분산,25.66,results/E4/details/runs.csv
+표,E4,1 · 20,1-2 평균,21.5,results/E4/details/runs.csv
+표,E4,1 · 20,1-2 표본분산,246.06,results/E4/details/runs.csv
+표,E4,1 · 100,0-1 평균,39.9,results/E4/details/runs.csv
+표,E4,1 · 100,0-1 표본분산,856.10,results/E4/details/runs.csv
+표,E4,1 · 100,1-2 평균,35.8,results/E4/details/runs.csv
+표,E4,1 · 100,1-2 표본분산,165.51,results/E4/details/runs.csv
+표,E4,1 · 500,0-1 평균,80.9,results/E4/details/runs.csv
+표,E4,1 · 500,0-1 표본분산,866.77,results/E4/details/runs.csv
+표,E4,1 · 500,1-2 평균,94.0,results/E4/details/runs.csv
+표,E4,1 · 500,1-2 표본분산,711.56,results/E4/details/runs.csv
+표,E4,3 · 20,0-1 평균,64.1,results/E4/details/runs.csv
+표,E4,3 · 20,0-1 표본분산,1877.66,results/E4/details/runs.csv
+표,E4,3 · 20,1-2 평균,78.4,results/E4/details/runs.csv
+표,E4,3 · 20,1-2 표본분산,1725.16,results/E4/details/runs.csv
+표,E4,3 · 100,0-1 평균,125.6,results/E4/details/runs.csv
+표,E4,3 · 100,0-1 표본분산,2887.82,results/E4/details/runs.csv
+표,E4,3 · 100,1-2 평균,152.4,results/E4/details/runs.csv
+표,E4,3 · 100,1-2 표본분산,1870.93,results/E4/details/runs.csv
+표,E4,3 · 500,0-1 평균,195.4,results/E4/details/runs.csv
+표,E4,3 · 500,0-1 표본분산,724.04,results/E4/details/runs.csv
+표,E4,3 · 500,1-2 평균,206.7,results/E4/details/runs.csv
+표,E4,3 · 500,1-2 표본분산,372.90,results/E4/details/runs.csv
+표,E4,10 · 20,0-1 평균,175.9,results/E4/details/runs.csv
+표,E4,10 · 20,0-1 표본분산,5286.10,results/E4/details/runs.csv
+표,E4,10 · 20,1-2 평균,244.6,results/E4/details/runs.csv
+표,E4,10 · 20,1-2 표본분산,11296.49,results/E4/details/runs.csv
+표,E4,10 · 100,0-1 평균,246.9,results/E4/details/runs.csv
+표,E4,10 · 100,0-1 표본분산,754.32,results/E4/details/runs.csv
+표,E4,10 · 100,1-2 평균,378.9,results/E4/details/runs.csv
+표,E4,10 · 100,1-2 표본분산,1936.10,results/E4/details/runs.csv
+표,E4,10 · 500,0-1 평균,268.6,results/E4/details/runs.csv
+표,E4,10 · 500,0-1 표본분산,321.16,results/E4/details/runs.csv
+표,E4,10 · 500,1-2 평균,414.4,results/E4/details/runs.csv
+표,E4,10 · 500,1-2 표본분산,257.82,results/E4/details/runs.csv
+보조,E4,0-1 분산 감소,%,74.9,results/E4/details/runs.csv
+보조,E4,1-2 분산 감소,%,80.1,results/E4/details/runs.csv
+표,E5,Forward · Nearest,빈 픽셀,907105,results/E5/details/coverage.csv
+표,E5,Forward · Nearest,비율(%),33.73,results/E5/details/coverage.csv
+표,E5,Forward · Bilinear,빈 픽셀,8029,results/E5/details/coverage.csv
+표,E5,Forward · Bilinear,비율(%),0.30,results/E5/details/coverage.csv
+표,E5,Inverse · Nearest,빈 픽셀,0,results/E5/details/coverage.csv
+표,E5,Inverse · Nearest,비율(%),0.00,results/E5/details/coverage.csv
+표,E5,Inverse · Bilinear,빈 픽셀,0,results/E5/details/coverage.csv
+표,E5,Inverse · Bilinear,비율(%),0.00,results/E5/details/coverage.csv
+보조,E5,투영 합집합,픽셀,2689652,results/E5/details/coverage.csv
+보조,E5,정방향 양선형 보간 시 빈 픽셀 감소,%,99.11,results/E5/details/coverage.csv
+표,E6,0 px,RGB 차이,24.48,results/E6/details/seams.csv
+표,E6,10 px,RGB 차이,8.618,results/E6/details/seams.csv
+표,E6,50 px,RGB 차이,8.073,results/E6/details/seams.csv
+표,E6,200 px,RGB 차이,8.053,results/E6/details/seams.csv
+표,E6,Full Overlap,RGB 차이,8.057,results/E6/details/seams.csv
+보조,E6,50px와 200px의 경계 차이,RGB,0.020,results/E6/details/seams.csv
+표,E7,5,장수,103,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,쌍당 평균 인라이어,1452.71,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,끝 번호,510,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,끝 단방향(px),23.74,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,끝 왕복(px),2.58,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,480번 왕복(px),2.00,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+보조,E7,5 간격 480번 단방향,px,20.91,results/E7/details/pairs.csv + results/E7/details/landmarks.json
+표,E7,15,장수,35,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,쌍당 평균 인라이어,1328.50,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,끝 번호,510,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,끝 단방향(px),23.48,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,끝 왕복(px),6.52,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,480번 왕복(px),5.93,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+보조,E7,15 간격 480번 단방향,px,20.78,results/E7/details/pairs.csv + results/E7/details/landmarks.json
+표,E7,30,장수,18,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,쌍당 평균 인라이어,1105.53,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,끝 번호,510,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,끝 단방향(px),23.99,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,끝 왕복(px),2.73,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,480번 왕복(px),2.38,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+보조,E7,30 간격 480번 단방향,px,21.35,results/E7/details/pairs.csv + results/E7/details/landmarks.json
+표,E7,60,장수,9,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,쌍당 평균 인라이어,744.50,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,끝 번호,480,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,끝 단방향(px),19.84,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,끝 왕복(px),24.80,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,480번 왕복(px),24.80,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+보조,E7,60 간격 480번 단방향,px,19.84,results/E7/details/pairs.csv + results/E7/details/landmarks.json
+보조,E7,단방향 관찰점,개,5,results/E7/details/landmarks.json
+보조,E7,왕복 격자점,개,63,results/E7/details/prediction.json
+보조,E7,5 간격 480번 왕복 오차 최솟값 횟수,회 / 10개 시드,9,results/E7/details/seed_runs.csv
+보조,E7,15 간격 480번 왕복 오차 최솟값 횟수,회 / 10개 시드,1,results/E7/details/seed_runs.csv
+보조,E7,30 간격 480번 왕복 오차 최솟값 횟수,회 / 10개 시드,0,results/E7/details/seed_runs.csv
+보조,E7,60 간격 480번 왕복 오차 최솟값 횟수,회 / 10개 시드,0,results/E7/details/seed_runs.csv
+표,E8,First,첫 장 면적(배),1.00,results/E8/details/bounds.json + data/frames/set1_frames/summary.json
+표,E8,First,마지막 장 면적(배),12.26,results/E8/details/bounds.json + data/frames/set1_frames/summary.json
+표,E8,First,가로(px),7347,results/E8/details/bounds.json + data/frames/set1_frames/summary.json
+표,E8,First,세로(px),3347,results/E8/details/bounds.json + data/frames/set1_frames/summary.json
+표,E8,Middle,첫 장 면적(배),1.46,results/E8/details/bounds.json + data/frames/set1_frames/summary.json
+표,E8,Middle,마지막 장 면적(배),1.48,results/E8/details/bounds.json + data/frames/set1_frames/summary.json
+표,E8,Middle,가로(px),3171,results/E8/details/bounds.json + data/frames/set1_frames/summary.json
+표,E8,Middle,세로(px),1100,results/E8/details/bounds.json + data/frames/set1_frames/summary.json
+보조,E9,기본 비율,비율,0.8,results/E9/summary.json
+보조,E9,한 쌍의 책장별 관찰점,개,6,results/E9/details/landmarks.json
+표,E9,뒤쪽 책장,평균 오차(px),1.63,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,뒤쪽 책장,3px 이내,16,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,뒤쪽 책장,전체,18,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,앞쪽 책장,평균 오차(px),638.19,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,앞쪽 책장,3px 이내,0,results/E9/details/landmarks.json + results/E9/details/geometry.json
+표,E9,앞쪽 책장,전체,18,results/E9/details/landmarks.json + results/E9/details/geometry.json
+보조,1–2,Set 1 가로,px,3840,data/frames/set1_frames/summary.json
+보조,1–2,Set 1 세로,px,2160,data/frames/set1_frames/summary.json
+보조,1–2,Set 1 프레임 속도,fps,30,data/frames/set1_frames/summary.json
+보조,1–2,Set 1 추출,장,3,data/frames/set1_frames/summary.json
+보조,1,가정한 수평 화각,°,70,data/frames/set1_frames/summary.json
+보조,1,회전각 추정,°,67.0,data/frames/set1_frames/summary.json
+보조,1,최대 회전 속도,°/s,5.21,data/frames/set1_frames/summary.json
+보조,1–2,Set 2 가로,px,3840,data/frames/set2_frames/summary.json
+보조,1–2,Set 2 세로,px,2160,data/frames/set2_frames/summary.json
+보조,1–2,Set 2 프레임 속도,fps,30,data/frames/set2_frames/summary.json
+보조,1–2,Set 2 추출,장,4,data/frames/set2_frames/summary.json
+보조,4.3,fixed 두 쌍 반복 합의 평균,회,10000,results/discussion/by_seed.csv
+보조,4.3,adaptive 두 쌍 반복 합의 평균,회,800,results/discussion/by_seed.csv
+보조,4.3,역행렬만 사용한 왕복 오차의 최댓값,px,0.000000000000119,results/discussion/cycle.csv
+보조,4.3,같은 크기에서 평행 이동 생략 시 손실,픽셀,850098,results/discussion/canvas.csv
+보조,4.3,2번 프레임 가중치 합 나눗셈 적용,평균 RGB,154.99,results/discussion/splat.csv
+보조,4.3,2번 프레임 가중치 합 나눗셈 생략,평균 RGB,101.08,results/discussion/splat.csv
+보조,4.1,최종 추출 간격,프레임,5,data/frames/set1_05_frames/summary.json
+보조,4.1,최종 Ratio,비율,0.75,results/final_panoramas/summary.json
+보조,4.1,쌍별 RANSAC,회,500,results/final_panoramas/summary.json
+보조,4.1,임곗값,px,3,results/final_panoramas/summary.json
+보조,4.1,혼합 폭,px,50,results/final_panoramas/summary.json
+보조,4.1,추출 프레임,장,103,results/final_panoramas/summary.json
+보조,4.1,중앙 인덱스,번호,51,results/final_panoramas/summary.json
+보조,4.1,프레임 쌍,쌍,102,results/final_panoramas/summary.json
+보조,4.1,가로,px,4011,results/final_panoramas/summary.json
+보조,4.1,세로,px,1366,results/final_panoramas/summary.json
+보조,4.1,평균 인라이어,개,1475.14,results/final_panoramas/summary.json

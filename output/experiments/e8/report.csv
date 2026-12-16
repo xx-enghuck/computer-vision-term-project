@@ -1,9 +1,0 @@
-﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
-표,E8,First,첫 장 면적(배),1.00,output/experiments/e8/bounds.json + output/set1_frames/summary.json
-표,E8,First,마지막 장 면적(배),12.26,output/experiments/e8/bounds.json + output/set1_frames/summary.json
-표,E8,First,가로(px),7347,output/experiments/e8/bounds.json + output/set1_frames/summary.json
-표,E8,First,세로(px),3347,output/experiments/e8/bounds.json + output/set1_frames/summary.json
-표,E8,Middle,첫 장 면적(배),1.46,output/experiments/e8/bounds.json + output/set1_frames/summary.json
-표,E8,Middle,마지막 장 면적(배),1.48,output/experiments/e8/bounds.json + output/set1_frames/summary.json
-표,E8,Middle,가로(px),3171,output/experiments/e8/bounds.json + output/set1_frames/summary.json
-표,E8,Middle,세로(px),1100,output/experiments/e8/bounds.json + output/set1_frames/summary.json

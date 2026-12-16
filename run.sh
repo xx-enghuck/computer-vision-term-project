@@ -14,10 +14,11 @@ fi
 
 export PYTHONDONTWRITEBYTECODE=1
 case "${1:---help}" in
-    --pipeline) shift; exec "$interpreter" -B pipeline.py "$@" ;;
-    --checkpoints) exec "$interpreter" -B visualization.py "$@" ;;
+    --pipeline) shift; exec "$interpreter" -B src/pipeline.py "$@" ;;
+    --checkpoints) exec "$interpreter" -B src/visualization.py "$@" ;;
+    --numbers) shift; exec "$interpreter" -B src/report_numbers.py "$@" ;;
     --e1a|--e1b|--e[2-9])
-        # The custom experiment interface remains available for other seeds and parameters.
-        if [ "$#" -gt 1 ]; then exec "$interpreter" -B experiments.py "$@"; fi ;;
+        # Additional options request a separate parameter trial in scratch/.
+        if [ "$#" -gt 1 ]; then exec "$interpreter" -B src/experiments.py "$@"; fi ;;
 esac
-exec "$interpreter" -B reproduce.py "$@"
+exec "$interpreter" -B src/reproduce.py "$@"

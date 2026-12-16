@@ -1,0 +1,35 @@
+﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
+표,E7,5,장수,103,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,쌍당 평균 인라이어,1452.71,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,끝 번호,510,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,끝 단방향(px),23.74,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,끝 왕복(px),2.58,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,5,480번 왕복(px),2.00,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+보조,E7,5 간격 480번 단방향,px,20.91,results/E7/details/pairs.csv + results/E7/details/landmarks.json
+표,E7,15,장수,35,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,쌍당 평균 인라이어,1328.50,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,끝 번호,510,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,끝 단방향(px),23.48,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,끝 왕복(px),6.52,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,15,480번 왕복(px),5.93,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+보조,E7,15 간격 480번 단방향,px,20.78,results/E7/details/pairs.csv + results/E7/details/landmarks.json
+표,E7,30,장수,18,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,쌍당 평균 인라이어,1105.53,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,끝 번호,510,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,끝 단방향(px),23.99,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,끝 왕복(px),2.73,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,30,480번 왕복(px),2.38,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+보조,E7,30 간격 480번 단방향,px,21.35,results/E7/details/pairs.csv + results/E7/details/landmarks.json
+표,E7,60,장수,9,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,쌍당 평균 인라이어,744.50,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,끝 번호,480,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,끝 단방향(px),19.84,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,끝 왕복(px),24.80,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+표,E7,60,480번 왕복(px),24.80,results/E7/details/pairs.csv + results/E7/details/landmarks.json + results/E7/details/prediction.json + results/E7/details/extraction.json
+보조,E7,60 간격 480번 단방향,px,19.84,results/E7/details/pairs.csv + results/E7/details/landmarks.json
+보조,E7,단방향 관찰점,개,5,results/E7/details/landmarks.json
+보조,E7,왕복 격자점,개,63,results/E7/details/prediction.json
+보조,E7,5 간격 480번 왕복 오차 최솟값 횟수,회 / 10개 시드,9,results/E7/details/seed_runs.csv
+보조,E7,15 간격 480번 왕복 오차 최솟값 횟수,회 / 10개 시드,1,results/E7/details/seed_runs.csv
+보조,E7,30 간격 480번 왕복 오차 최솟값 횟수,회 / 10개 시드,0,results/E7/details/seed_runs.csv
+보조,E7,60 간격 480번 왕복 오차 최솟값 횟수,회 / 10개 시드,0,results/E7/details/seed_runs.csv

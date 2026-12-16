@@ -1,0 +1,34 @@
+{
+  "experiment": "e8",
+  "prediction": "첫 프레임을 기준으로 두면 0번의 면적은 그대로이고 2번은 기준 시선과 멀어 오른쪽으로 크게 늘어날 것으로 예상한다. 가운데 프레임을 기준으로 옮기면 첫 장도 조금 늘어나지만 두 끝 중 더 큰 면적 배율은 낮아지고, 세 장을 모두 담는 캔버스의 너비와 높이, 전체 픽셀 수도 줄어들 것으로 예상한다.",
+  "seed": 0,
+  "max_features": 2500,
+  "variant": "v0",
+  "ratio": 0.8,
+  "ransac_threshold_px": 3.0,
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "folder": "data/frames/set1_frames",
+  "frames": [
+    "frame_000.jpg",
+    "frame_001.jpg",
+    "frame_002.jpg"
+  ],
+  "prediction_file": "data/experiment_inputs/E8/prediction.json",
+  "rows": 2,
+  "files": [
+    "details/areas.csv",
+    "details/bounds.json",
+    "details/coverage.csv",
+    "details/first.png",
+    "details/footprints.json",
+    "details/middle.png",
+    "details/pairs.json",
+    "details/prediction.json",
+    "details/quarters.csv",
+    "details/seed_runs.csv",
+    "details/sensitivity.csv",
+    "figure.png",
+    "table.csv"
+  ]
+}
