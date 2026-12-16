@@ -1,0 +1,47 @@
+{
+  "recorded_utc": "2026-12-14T18:18:24.367956+00:00",
+  "prediction": "간격이 짧으면 연속 두 영상에서 같은 물체가 더 비슷한 위치와 크기로 보여 쌍당 평균 인라이어 수는 5, 15, 30, 60프레임 순으로 줄어들 것으로 예상한다. 5프레임 간격은 작은 추정 오차를 가장 많이 이어 붙이고, 60프레임 간격은 한 번에 장면이 크게 바뀌므로 공통 마지막 프레임에서의 누적 왕복 오차는 중간 간격인 15 또는 30프레임에서 가장 작을 것으로 본다.",
+  "prior_information": "기존 Set 1 추출 요약에서 512프레임, 약 30 fps임을 확인했다. AI가 E1~E6 결과와 E7 구현을 참고해 네 간격 비교 전에 예측을 기록했다.",
+  "conditions": {
+    "video": "set1.MOV",
+    "set": 1,
+    "frames": 512,
+    "first_src": 0,
+    "strides": [
+      5,
+      15,
+      30,
+      60
+    ],
+    "last_src": [
+      510,
+      510,
+      510,
+      480
+    ],
+    "common_end": 480,
+    "long_side": 1280,
+    "detector": "SIFT",
+    "variant": "v0",
+    "max_features": 2500,
+    "ratio": 0.8,
+    "seed": 0,
+    "ransac_threshold_px": 3.0,
+    "normalize": true,
+    "refit": true,
+    "adaptive": true,
+    "max_trials": 5000,
+    "grid_wh": [
+      9,
+      7
+    ],
+    "forward_seed": "seed+2*start",
+    "reverse_seed": "seed+2*start+1"
+  },
+  "metrics": {
+    "inliers": "Number of forward inliers in each pair after normalized-DLT refit, then arithmetic mean per stride.",
+    "cycle": "Mean 2D Euclidean displacement of 63 pixel centers after mapping the last frame to the first and back using independently matched/fitted reverse and forward paths. Evaluate at the last sampled source frame for each stride and at frame 480 for all. This tests accumulated consistency. No absolute ground truth is assumed.",
+    "primary_comparison": "Use common frame 480 for cross-stride comparisons. Also report each stride's own last sampled frame.",
+    "supplementary": "Recompute per-pair statistics and intermediate cycle errors using point-wise projection. Check sensitivity to seeds and to the sampled image region. Inspect endpoint overlap before deciding whether independent landmark validation is possible."
+  }
+}

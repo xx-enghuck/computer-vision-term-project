@@ -1,0 +1,5 @@
+warp,interpolation,support,filled_inside,holes,hole_percent,holes_single,holes_overlap,hits_outside,crop_holes,min_hole_x,max_hole_x
+forward,nearest,2689652,1782547,907105,33.7257385,907105,0,2493,6288,1,3168
+forward,bilinear,2689652,2681623,8029,0.2985145,8029,0,7330,460,2,3168
+inverse,nearest,2689652,2689652,0,0.0,0,0,0,0,,
+inverse,bilinear,2689652,2689652,0,0.0,0,0,0,0,,

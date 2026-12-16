@@ -1,0 +1,25 @@
+{
+  "recorded_utc": "2026-12-14T18:19:06.425556+00:00",
+  "reason": "단일 RANSAC 실행의 순위가 시드에 따라 바뀔 수 있어, 주 결과가 나오기 전에 보조 검증 조건을 정했다.",
+  "base_seeds": [
+    0,
+    2048,
+    4096,
+    6144,
+    8192,
+    10240,
+    12288,
+    14336,
+    16384,
+    18432
+  ],
+  "stride": [
+    5,
+    15,
+    30,
+    60
+  ],
+  "directions": "For each base, seed forward at base+2*start and backward at base+2*start+1. Reuse the same frames, descriptor matches, ratio and threshold. Base 0 is the original experiment.",
+  "metrics": "Full 9 x 7 grid and middle 7 x 5 grid (omit outer row/column). Report the mean and median over seeds, and the number of runs with smallest error at common frame 480. Seed spread is algorithmic variability on one video.",
+  "pair_control": "Additionally compare per-pair counts and fitted inlier fractions using only source 0 to 480. Check for repeated endpoint visibility in the extracted frames before treating any held-out point as a valid one-way reference."
+}

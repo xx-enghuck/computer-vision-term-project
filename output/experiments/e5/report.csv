@@ -1,0 +1,11 @@
+﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
+표,E5,Forward · Nearest,빈 픽셀,907105,output/experiments/e5/coverage.csv
+표,E5,Forward · Nearest,비율(%),33.73,output/experiments/e5/coverage.csv
+표,E5,Forward · Bilinear,빈 픽셀,8029,output/experiments/e5/coverage.csv
+표,E5,Forward · Bilinear,비율(%),0.30,output/experiments/e5/coverage.csv
+표,E5,Inverse · Nearest,빈 픽셀,0,output/experiments/e5/coverage.csv
+표,E5,Inverse · Nearest,비율(%),0.00,output/experiments/e5/coverage.csv
+표,E5,Inverse · Bilinear,빈 픽셀,0,output/experiments/e5/coverage.csv
+표,E5,Inverse · Bilinear,비율(%),0.00,output/experiments/e5/coverage.csv
+보조,E5,투영 합집합,픽셀,2689652,output/experiments/e5/coverage.csv
+보조,E5,정방향 양선형 보간 시 빈 픽셀 감소,%,99.11,output/experiments/e5/coverage.csv

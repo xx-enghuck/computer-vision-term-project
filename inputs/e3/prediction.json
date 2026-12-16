@@ -1,0 +1,40 @@
+{
+  "recorded_utc": "2026-12-14T17:41:30.775292+00:00",
+  "prediction": "RANSAC이 고른 네 점만 사용하면 개별 좌표 오차와 표본 배치에 민감하므로, 두 인접 쌍 모두 전체 인라이어로 다시 추정할 때 검증점의 평균 재투영 오차가 작아질 것으로 예상한다. 네 점으로 정해지는 해는 좌표 정규화 전후에 거의 같겠지만, 다수의 점으로 다시 풀 때는 정규화가 DLT 행렬의 열 크기 차이를 줄여 평균 오차도 낮출 것으로 예상한다. 따라서 정규화 후 전체 인라이어로 재추정한 모델이 두 쌍 모두에서 가장 정확할 것으로 예측한다.",
+  "prior_information": "E1, E2, and the default pipeline on Set 1 were run previously. No E3 scores were available. The three extracted images were viewed before writing this prediction.",
+  "conditions": {
+    "frames": [
+      "frame_000.jpg",
+      "frame_001.jpg",
+      "frame_002.jpg"
+    ],
+    "pairs": [
+      "0-1",
+      "1-2"
+    ],
+    "detector": "SIFT",
+    "variant": "v0",
+    "max_features": 2500,
+    "ratio": 0.8,
+    "seed_by_pair": [
+      0,
+      1
+    ],
+    "threshold_px": 3.0,
+    "adaptive": false,
+    "trials": 500,
+    "normalized": [
+      false,
+      true
+    ],
+    "model": [
+      "four",
+      "refit"
+    ]
+  },
+  "metrics": "Mean Euclidean reprojection distance (px) per pair over five points. Equal-weight mean across all ten points. Keep all observations including outliers.",
+  "supplementary": "Replay each pair using ten consecutive base seeds (0 to 9, plus pair index) with fixed controls. Compare raw and normalized DLT column scales, sampled points and numerical differences. The primary results use base seed 0.",
+  "preliminary_checkpoint_note": "AI visual annotation. Read 5 corresponding physical landmarks per adjacent pair from the original extracted frames with magnification and rulers. No algorithm matches, homography, registration, image search or error-based point selection. Freeze coordinates before any E3 run.",
+  "final_checkpoint_file": "checkpoints.json",
+  "final_points_provenance": "inputs/e3/point_source.json"
+}

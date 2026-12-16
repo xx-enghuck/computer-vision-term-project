@@ -1,0 +1,32 @@
+{
+  "recorded_utc": "2026-12-15T19:23:10.569479+00:00",
+  "prediction": "V0과 V1은 앞선 실험에서 확인했다. 중심 가중만으로는 정답 수가 늘지 않았다. 셀과 방향의 경계를 넘나드는 표본을 분산하는 V2가 15° 회전에서 정답 수를 늘리는지 확인한다. V3에서는 강한 경계의 영향을 제한하면 V2보다 통합 정밀도가 높아질 것으로 예상한다. 최종 조합에서 보간을 빼면 정밀도가 하락하고, 가중치를 빼면 정답 수와 정밀도가 다르게 움직일 수 있다.",
+  "prior_information": "This is a revised three-method comparison. The baseline, Gaussian-only and full three-method outcomes were already available from the earlier exploration (3,861, 3,854 and 4,066 correct). The new measurements are a rerun, not an independent test.",
+  "conditions": {
+    "frame": "set1_frames/frame_001.jpg",
+    "test_frame": 1,
+    "detector": "SIFT (no optional refinement)",
+    "max_features": 2500,
+    "ratio": 0.8,
+    "tolerance": "strictly <2 px in the target copy",
+    "scale": [
+      1.5,
+      2,
+      3
+    ],
+    "rotation_deg": [
+      15,
+      30,
+      90
+    ],
+    "seed": 0,
+    "aggregate": "sum(correct)/sum(matches)"
+  },
+  "versions": {
+    "v0": "Lecture 6 slides 86-91",
+    "v1": "+ Gaussian weighting (orientation and descriptor)",
+    "v2": "+ trilinear interpolation of descriptor votes",
+    "v3": "+ clipping at 0.2 and L2 renormalization"
+  },
+  "comparisons": "Compare each added method to the previous version. Remove each of the three methods independently from V3. The no_clip control equals V2."
+}

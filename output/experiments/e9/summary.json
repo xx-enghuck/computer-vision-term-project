@@ -1,0 +1,40 @@
+{
+  "experiment": "e9",
+  "prediction": "옆으로 이동하며 찍은 Set 2에서는 가까운 앞 서가의 책등과 기둥이 뒤쪽 벽면의 책 표지보다 화면에서 더 크게 움직일 것으로 예상한다. 뒤쪽에 공통으로 보이는 표지가 많아 RANSAC은 주로 뒤쪽을 정렬할 것으로 본다. 호모그래피 추정과 파노라마 생성에 성공해도 앞 서가의 같은 지점은 3 px 안에 맞추기 어렵고, 겹친 부분에서 책등·기둥·선반의 윤곽이 겹치거나 끊길 것으로 예상한다.",
+  "seed": 0,
+  "max_features": 2500,
+  "variant": "v0",
+  "ratio": 0.8,
+  "ransac_threshold_px": 3.0,
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "folder": "set2_frames",
+  "frames": [
+    "frame_000.jpg",
+    "frame_001.jpg",
+    "frame_002.jpg",
+    "frame_003.jpg"
+  ],
+  "prediction_file": "inputs/e9/prediction.json",
+  "rows": 3,
+  "files": [
+    "automatic.csv",
+    "bands.csv",
+    "canvas.json",
+    "crops.csv",
+    "depth.csv",
+    "figure.png",
+    "geometry.json",
+    "landmark_errors.csv",
+    "landmarks.json",
+    "panorama.png",
+    "prediction.json",
+    "regions.csv",
+    "residuals_0-1.png",
+    "residuals_1-2.png",
+    "residuals_2-3.png",
+    "seed_pairs.csv",
+    "seed_runs.csv",
+    "table.csv"
+  ]
+}

@@ -1,0 +1,7 @@
+﻿구분,절,조건 또는 지표,항목 또는 단위,재계산,근거
+표,E6,0 px,RGB 차이,24.48,output/experiments/e6/seams.csv
+표,E6,10 px,RGB 차이,8.618,output/experiments/e6/seams.csv
+표,E6,50 px,RGB 차이,8.073,output/experiments/e6/seams.csv
+표,E6,200 px,RGB 차이,8.053,output/experiments/e6/seams.csv
+표,E6,Full Overlap,RGB 차이,8.057,output/experiments/e6/seams.csv
+보조,E6,50px와 200px의 경계 차이,RGB,0.020,output/experiments/e6/seams.csv

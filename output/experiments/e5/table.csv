@@ -1,0 +1,5 @@
+warp,interpolation,expected_pixels,holes,hole_fraction
+forward,nearest,2689652,907105,0.33725738497024893
+forward,bilinear,2689652,8029,0.002985144546580747
+inverse,nearest,2689652,0,0.0
+inverse,bilinear,2689652,0,0.0

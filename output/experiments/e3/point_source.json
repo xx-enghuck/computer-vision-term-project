@@ -1,0 +1,41 @@
+{
+  "source": "The student manually selected all ten corresponding locations, five per pair. The six existing pairs were retained from the input tool. Four new selections were recovered at the original integer pixel coordinates from figure 5 of the Word document saved by the student. The independently rerun scores match all entries in the saved table 5 at the printed precision. The same annotations appear in figure 4 of the final black-and-white report.",
+  "frame_size_wh": [
+    1280,
+    720
+  ],
+  "student_selected": {
+    "0-1": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "1-2": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "newly_marked": {
+    "0-1": [
+      2,
+      3,
+      4,
+      5
+    ]
+  },
+  "file_columns": [
+    "x",
+    "y",
+    "x_prime",
+    "y_prime"
+  ],
+  "indexing": "Point labels in the figure start at 1. The point column in errors.csv starts at 0.",
+  "extraction": "The saved plot used u = 28 + 1320 * pair_index + 614 * side + 0.625 * (x - x0), v = 0.625 * y, with x0 = 320 on the left, 0 on the right. No coordinate was adjusted after the rerun.",
+  "checkpoints_sha256": "6740b7d1d8f291a7981733efdc245940e13fe3a1712e570bbabc2d46844b432c",
+  "prediction_note": "prediction.json is the historical record from the initial test with provisional annotations. Only checkpoints.json was used for this report and its replay."
+}

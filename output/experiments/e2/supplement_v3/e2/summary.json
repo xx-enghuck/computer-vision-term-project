@@ -1,0 +1,29 @@
+{
+  "experiment": "e2",
+  "prediction": "세 기법을 모두 적용한 V3에서도 off에서 매칭 수가 가장 많고 0.6에서 인라이어 비율이 가장 높으며 반복 수가 가장 적을 것으로 예상한다. 주 실험 V0은 그대로 두고 보조 실험만 이 조합으로 측정한다.",
+  "seed": 0,
+  "max_features": 2500,
+  "variant": "v3",
+  "ratio": "sweep",
+  "ransac_threshold_px": 3.0,
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "folder": "set1_frames",
+  "frames": [
+    "frame_000.jpg",
+    "frame_001.jpg",
+    "frame_002.jpg"
+  ],
+  "prediction_file": "inputs/e2/prediction.json",
+  "rows": 8,
+  "files": [
+    "figure.png",
+    "fixed_model_bins.csv",
+    "matches.csv.gz",
+    "models.json",
+    "prediction.json",
+    "table.csv",
+    "totals.csv",
+    "trials.csv"
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "recorded_utc": "2026-12-14T18:08:52.940079+00:00",
+  "prediction": "폭 0에서는 한쪽 프레임만 쓰므로 혼합으로 인한 이중 윤곽은 없지만 정렬이나 밝기가 조금만 달라도 이음선이 가장 선명할 것이다. 10 px에서 중앙의 색 차이가 크게 줄고 50 px에서는 전환이 더 자연스러워질 것으로 예상한다. 200 px와 겹침 전체에서는 중앙의 이음선이 더 약해지겠지만 어긋난 책등과 선반이 넓은 범위에서 겹쳐 잔상이 늘 것이다. 두 현상을 함께 고려하면 50 px가 가장 무난할 것으로 예상한다.",
+  "prior_information": "기본 파노라마와 E5의 역방향 양선형 결과에서 겹침 전체를 혼합한 모습은 이미 보았다. AI가 E6 다섯 조건을 함께 실행하기 전에 예측을 기록했다.",
+  "conditions": {
+    "folder": "set1_frames",
+    "frames": [
+      "frame_000.jpg",
+      "frame_001.jpg",
+      "frame_002.jpg"
+    ],
+    "reference_frame": 1,
+    "detector": "SIFT",
+    "variant": "v0",
+    "max_features": 2500,
+    "ratio": 0.8,
+    "seed": 0,
+    "ransac_threshold_px": 3.0,
+    "normalize": true,
+    "refit": true,
+    "adaptive": true,
+    "max_trials": 5000,
+    "warp": "inverse",
+    "interpolation": "bilinear",
+    "band_px": [
+      0,
+      10,
+      50,
+      200,
+      "full"
+    ],
+    "alpha": "Old mosaic weight decreases linearly across a band centered on each overlap row. Width is clipped to each row's span. Hard cut assigns the middle pixel to the new frame for left-to-right sweeps."
+  },
+  "metrics": {
+    "seam": "Mean absolute RGB difference across adjacent columns at the alpha=0.5 transition. Pool valid seam rows over both compositing steps.",
+    "ghosting_proxy": "Mean of 4*alpha*(1-alpha)*mean(abs(old-new)) over all overlap pixels in the two compositing steps. Proxy only. Inspect fixed crops of both seams; look for displaced copies of the same edges.",
+    "secondary": "Verify alpha ramps and outputs independently, report actual mixed area and read both source images at locations that illustrate seam cuts and double contours."
+  }
+}

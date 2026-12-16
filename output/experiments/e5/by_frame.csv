@@ -1,0 +1,13 @@
+warp,interpolation,frame,projected_pixels,holes_before_compositing,filled_by_other_frames,holes_after_inside_frame,min_final_hole_x,max_final_hole_x
+forward,nearest,0,1338363,476218,40284,435934,1,1237
+forward,nearest,1,921600,0,0,0,,
+forward,nearest,2,1356387,501573,30402,471171,1817,3168
+forward,bilinear,0,1338363,1904,0,1904,2,88
+forward,bilinear,1,921600,0,0,0,,
+forward,bilinear,2,1356387,6125,0,6125,2926,3168
+inverse,nearest,0,1338363,0,0,0,,
+inverse,nearest,1,921600,0,0,0,,
+inverse,nearest,2,1356387,0,0,0,,
+inverse,bilinear,0,1338363,0,0,0,,
+inverse,bilinear,1,921600,0,0,0,,
+inverse,bilinear,2,1356387,0,0,0,,

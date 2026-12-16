@@ -1,0 +1,4 @@
+# Tested with CPython 3.12.13. Keep the numeric and video stacks fixed.
+numpy==2.5.2
+Pillow==12.3.0
+opencv-python-headless==5.0.0.93

@@ -1,0 +1,50 @@
+{
+  "recorded_utc": "2026-12-14T18:45:04.999203+00:00",
+  "prediction": "옆으로 이동하며 찍은 Set 2에서는 가까운 앞 서가의 책등과 기둥이 뒤쪽 벽면의 책 표지보다 화면에서 더 크게 움직일 것으로 예상한다. 뒤쪽에 공통으로 보이는 표지가 많아 RANSAC은 주로 뒤쪽을 정렬할 것으로 본다. 호모그래피 추정과 파노라마 생성에 성공해도 앞 서가의 같은 지점은 3 px 안에 맞추기 어렵고, 겹친 부분에서 책등·기둥·선반의 윤곽이 겹치거나 끊길 것으로 예상한다.",
+  "prior_information": "AI가 과제 설명, E9 구현과 Set 2의 네 입력 이미지를 확인한 후 새 E9 진단을 실행하기 전에 기록했다. 기존 기본 파이프라인의 Set 2 결과 파일도 이미 있었으므로 최초 실행에 대한 맹검 예측은 아니다.",
+  "conditions": {
+    "folder": "set2_frames",
+    "src_frames": [
+      0,
+      303,
+      629,
+      813
+    ],
+    "size": [
+      1280,
+      720
+    ],
+    "reference": 1,
+    "detector": "SIFT",
+    "variant": "v0",
+    "max_features": 2500,
+    "ratio": 0.8,
+    "seed": 0,
+    "ransac_threshold_px": 3.0,
+    "normalize": true,
+    "refit": true,
+    "adaptive": true,
+    "max_trials": 5000,
+    "warp": "inverse",
+    "interpolation": "bilinear",
+    "blend": "whole overlap, linear alpha"
+  },
+  "checks": {
+    "primary": "Run ./run.sh --e9, compute pair-level and 3x3 spatial summaries and preserve all failures. Cross-check against ./run.sh --pipeline set2_frames with the Set 1 defaults.",
+    "supplement": "Choose visually identifiable corresponding landmarks from input JPEGs only, before inspecting matches, metrics or panorama. Compare displacement and transfer error for front vs back. Preserve failures and note limited overlap. Inspect actual blends using selected crops.",
+    "interpretation": "Do not equate the count of high residuals with parallax. Repeated shelf patterns, occlusion and mismatches may affect the totals. Check whether even reliable correspondences at different depths are incompatible with the same H.",
+    "base_seeds": [
+      0,
+      20,
+      40,
+      60,
+      80,
+      100,
+      120,
+      140,
+      160,
+      180
+    ],
+    "seed_test": "Repeat the fitted model with the same inputs and matches, changing b in the per-pair RANSAC seed b+i only. Do not tune the main result."
+  }
+}

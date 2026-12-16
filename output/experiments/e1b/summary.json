@@ -1,0 +1,40 @@
+{
+  "experiment": "e1b",
+  "prediction": "V0과 V1은 앞선 실험에서 확인했다. 중심 가중만으로는 정답 수가 늘지 않았다. 셀과 방향의 경계를 넘나드는 표본을 분산하는 V2가 15° 회전에서 정답 수를 늘리는지 확인한다. V3에서는 강한 경계의 영향을 제한하면 V2보다 통합 정밀도가 높아질 것으로 예상한다. 최종 조합에서 보간을 빼면 정밀도가 하락하고, 가중치를 빼면 정답 수와 정밀도가 다르게 움직일 수 있다.",
+  "seed": 0,
+  "max_features": 2500,
+  "variant": [
+    "v0",
+    "v1",
+    "v2",
+    "v3",
+    "no_gaussian",
+    "no_trilinear",
+    "no_clip"
+  ],
+  "ratio": 0.8,
+  "ransac_threshold_px": 3.0,
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "folder": "set1_frames",
+  "frames": [
+    "frame_000.jpg",
+    "frame_001.jpg",
+    "frame_002.jpg"
+  ],
+  "test_frame": 1,
+  "prediction_file": "inputs/e1b/prediction.json",
+  "rows": 42,
+  "files": [
+    "baseline_first.csv",
+    "diagnostics.csv",
+    "figure.png",
+    "matches.csv.gz",
+    "pooled_changes.csv",
+    "prediction.json",
+    "table.csv",
+    "totals.csv",
+    "transitions.csv",
+    "v0_vs_v3.csv"
+  ]
+}

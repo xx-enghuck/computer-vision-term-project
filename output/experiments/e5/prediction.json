@@ -1,0 +1,36 @@
+{
+  "recorded_utc": "2026-12-14T18:00:47.734780+00:00",
+  "prediction": "전방 최근접은 확대된 영역에서 이웃한 원본 픽셀의 투영 위치가 벌어져 구멍이 가장 많을 것이다. 전방 양선형은 원본 값을 목적지의 주변 최대 네 픽셀에 나누므로 구멍을 크게 줄이겠지만, 확대가 큰 가장자리에는 일부가 남을 수 있다. 역방향은 각 목적지에서 원본 좌표를 찾아 읽으므로 최근접과 양선형 모두 구멍이 0개일 것으로 예상한다. 역방향에서 보간법은 주로 픽셀 값에 영향을 줄 것이다.",
+  "prior_information": "E1a~E4 및 기본 파노라마를 앞서 실행했다. 위 예측은 이번 E5 네 조건 일괄 측정에 앞서 AI가 코드와 원리를 바탕으로 작성했다.",
+  "conditions": {
+    "folder": "set1_frames",
+    "frames": [
+      0,
+      1,
+      2
+    ],
+    "reference_frame": 1,
+    "detector": "SIFT",
+    "variant": "v0",
+    "max_features": 2500,
+    "ratio": 0.8,
+    "seed": 0,
+    "threshold_px": 3.0,
+    "normalize": true,
+    "refit": true,
+    "adaptive": true,
+    "max_trials": 5000,
+    "common_canvas": true,
+    "warp": [
+      "forward",
+      "inverse"
+    ],
+    "interpolation": [
+      "nearest",
+      "bilinear"
+    ],
+    "blend": "linear, full overlap"
+  },
+  "metrics": "Count unfilled integer pixel centers in the union of the three projected image quadrilaterals after compositing. Divide by the common support size for the fraction. Use coverage masks, independent of RGB.",
+  "supplementary": "Verify with independent back-projection and forward-hit masks. Compute frame and overlap diagnostics, compare the same crop across conditions, and replay the experiment."
+}

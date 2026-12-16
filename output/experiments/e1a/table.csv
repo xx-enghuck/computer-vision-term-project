@@ -1,0 +1,11 @@
+detector,pair,features_a,features_b,matches,correct_matches,precision,inliers_3px,inlier_ratio,scoring
+Harris,0-1,2268,2339,688,,,404,0.5872093023255814,unlabelled
+Harris,1-2,2339,2221,716,,,316,0.441340782122905,unlabelled
+Harris,scale / 1.5,2339,1313,224,80,0.35714285714285715,,,known_transform
+Harris,scale / 2,2339,872,152,11,0.07236842105263158,,,known_transform
+Harris,scale / 3,2339,448,155,1,0.0064516129032258064,,,known_transform
+SIFT,0-1,2500,2500,581,,,219,0.3769363166953528,unlabelled
+SIFT,1-2,2500,2500,731,,,231,0.31600547195622436,unlabelled
+SIFT,scale / 1.5,2500,1536,313,50,0.1597444089456869,,,known_transform
+SIFT,scale / 2,2500,839,757,496,0.655217965653897,,,known_transform
+SIFT,scale / 3,2500,389,329,25,0.07598784194528875,,,known_transform

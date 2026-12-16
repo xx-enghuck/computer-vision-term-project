@@ -1,0 +1,37 @@
+{
+  "experiment": "e3",
+  "prediction": "RANSAC이 고른 네 점만 사용하면 개별 좌표 오차와 표본 배치에 민감하므로, 두 인접 쌍 모두 전체 인라이어로 다시 추정할 때 검증점의 평균 재투영 오차가 작아질 것으로 예상한다. 네 점으로 정해지는 해는 좌표 정규화 전후에 거의 같겠지만, 다수의 점으로 다시 풀 때는 정규화가 DLT 행렬의 열 크기 차이를 줄여 평균 오차도 낮출 것으로 예상한다. 따라서 정규화 후 전체 인라이어로 재추정한 모델이 두 쌍 모두에서 가장 정확할 것으로 예측한다.",
+  "seed": 0,
+  "max_features": 2500,
+  "variant": "v0",
+  "ratio": 0.8,
+  "ransac_threshold_px": 3.0,
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "folder": "set1_frames",
+  "frames": [
+    "frame_000.jpg",
+    "frame_001.jpg",
+    "frame_002.jpg"
+  ],
+  "checkpoints": "checkpoints.json",
+  "prediction_file": "inputs/e3/prediction.json",
+  "rows": 8,
+  "files": [
+    "checkpoints_used.json",
+    "comparison_by_seed.csv",
+    "diagnostics.csv",
+    "errors.csv",
+    "figure.png",
+    "fit_support.csv",
+    "means.csv",
+    "models.json",
+    "point_source.json",
+    "prediction.json",
+    "projections.csv",
+    "replicates.csv",
+    "sample_checks.csv",
+    "table.csv",
+    "totals.csv"
+  ]
+}

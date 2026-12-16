@@ -1,0 +1,31 @@
+{
+  "experiment": "e2",
+  "prediction": "두 인접 쌍 모두 off에서 매칭 수가 가장 많고 인라이어 비율은 가장 낮을 것으로 예상한다. 0.9에서 0.75, 0.6으로 기준을 낮출수록 모호한 매칭이 줄어 인라이어 비율이 높아지고 RANSAC은 더 빨리 멈출 것으로 본다. 0.6에서는 기하적으로 일치하는 매칭도 잃을 수 있어 인라이어 수와 반복 비용을 함께 고려하면 0.75가 절충점일 것으로 예상한다.",
+  "seed": 0,
+  "max_features": 2500,
+  "variant": "v0",
+  "ratio": "sweep",
+  "ransac_threshold_px": 3.0,
+  "numpy": "2.5.2",
+  "python": "3.12.13",
+  "folder": "set1_frames",
+  "frames": [
+    "frame_000.jpg",
+    "frame_001.jpg",
+    "frame_002.jpg"
+  ],
+  "prediction_file": "inputs/e2/prediction.json",
+  "rows": 8,
+  "files": [
+    "figure.png",
+    "fixed_model_bins.csv",
+    "matches.csv.gz",
+    "models.json",
+    "prediction.json",
+    "replicates.csv",
+    "stability.csv",
+    "table.csv",
+    "totals.csv",
+    "trials.csv"
+  ]
+}

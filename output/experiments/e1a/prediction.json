@@ -1,0 +1,19 @@
+{
+  "recorded_utc": "2026-12-14T16:53:08.696031+00:00",
+  "prediction": "실제 인접 프레임에서는 고정 스케일 Harris가 책장 모서리와 책등의 뚜렷한 교차점을 잘 잡아 두 쌍에서 모두 SIFT보다 기하학적으로 일치하는 매칭이 많을 것으로 예상한다. 이 부분은 앞서 확인한 파노라마 예비 실행의 인라이어 수를 참고했다. 새로 평가하는 1.5배·2배·3배 축소본에서는 다중 스케일 SIFT가 세 조건 모두에서 정답 매칭 수와 정밀도가 더 높고, 특히 한 옥타브 차이에 해당하는 2배에서 정답 수 격차가 가장 클 것으로 예상한다. 3배에서는 세부 정보가 줄어 두 검출기 모두 2배보다 정답 수가 적을 것으로 예상한다.",
+  "conditions": {
+    "dataset": "set1_frames",
+    "original_index": 1,
+    "descriptor": "v0",
+    "max_features": 2500,
+    "ratio": 0.8,
+    "seed": 0,
+    "adjacent_metric": "RANSAC geometric inliers at <=3 px, not ground truth. Assess agreement with a shared reference separately.",
+    "known_metric": "test_pairs.correct_matches, <2 px measured on each copy",
+    "factors": [
+      1.5,
+      2.0,
+      3.0
+    ]
+  }
+}
